@@ -14,6 +14,6 @@ If you want even more AGDG...
 * Follow [@abqgames](https://twitter.com/abqgames) on twitter
 * Contact Michael if you want to add/edit this wiki
 
-# Links
+# Sections
 
-* [org page](https://github.com/AlbuquerqueGameDevelopersGuild/albuquerquegamedevelopersguild.github.io/wiki/Organization): A place for organizational/administrative information.
+* [org](https://github.com/AlbuquerqueGameDevelopersGuild/albuquerquegamedevelopersguild.github.io/wiki/Organization): A place for organizational/administrative information.
