@@ -1,6 +1,6 @@
 Welcome to the Albuquerque Game Developer's Guild Wiki!
 
-This is a place to have documents/information/links that don't fit in Facebook or Slack.
+This wiki is a place to have documents/information/links that we need to collaboratively edit and don't fit in Facebook or Slack.
 
 # Quick Start For New Members
 
@@ -13,3 +13,7 @@ If you want even more AGDG...
 * Join [AGDG Slack](https://agdg.slack.com) for casual chat, organizational discussion, etc. Contact Brooks to join.
 * Follow [@abqgames](https://twitter.com/abqgames) on twitter
 * Contact Michael if you want to add/edit this wiki
+
+# Links
+
+* [org page](https://github.com/AlbuquerqueGameDevelopersGuild/albuquerquegamedevelopersguild.github.io/wiki/Organization): A place for organizational/administrative information.
