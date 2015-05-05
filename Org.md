@@ -1,3 +1,6 @@
-This is a placeholder page. We can use this to track the organizational efforts of the group. Feel free to add/edit whatever.
+On this page, we will track the organizational efforts of the group.
 
-Make sure to also join #org on Slack.
+If you are interested in organizational activities, make sure to also join #org on Slack.
+
+# Sections
+[Contact List](https://github.com/AlbuquerqueGameDevelopersGuild/albuquerquegamedevelopersguild.github.io/wiki/Contacts)
