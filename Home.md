@@ -5,7 +5,7 @@ This wiki is a place to have documents/information/links that we need to collabo
 # Quick Start For New Members
 
 If you're new, make sure to...
-* Weekly meetings Tuesday 6:30pm at Levitated
+* Attend weekly meetings Tuesday 6:30pm at Levitated
 * Join [AGDG Facebook Group](https://www.facebook.com/groups/abqguild/) for announcements, discussion, interesting posts
 * [Be nice](http://phaser.io/community/be-nice)
 
