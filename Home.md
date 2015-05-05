@@ -16,4 +16,4 @@ If you want even more AGDG...
 
 # Sections
 
-* [org](https://github.com/AlbuquerqueGameDevelopersGuild/albuquerquegamedevelopersguild.github.io/wiki/Organization): A place for organizational/administrative information.
+* [org](https://github.com/AlbuquerqueGameDevelopersGuild/albuquerquegamedevelopersguild.github.io/wiki/Org): A place for organizational/administrative information.
