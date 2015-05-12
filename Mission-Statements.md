@@ -1,3 +1,5 @@
+This page is for prospective mission statements. Feel free to add mission statements.
+
 Nurturing connection and collaboration among drought resistant game devs who inspire each other to participate in the discourse of contemporary games, practice, and master the art of play. - Brooks Walch
 
 We are a community of local developers, artists, and students dedicated to the craft of game development. We want Albuquerque to be an amazing place to learn about and work on games. - Glenn Eguchi
